@@ -51,9 +51,13 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${syne.variable} ${outfit.variable} ${jetbrainsMono.variable} scroll-smooth antialiased`}
+      className={`${syne.variable} ${outfit.variable} ${jetbrainsMono.variable} scroll-smooth scroll-pt-20 antialiased`}
     >
-      <body className="bg-[#050505] text-white min-h-screen flex flex-col font-sans custom-cursor-enabled selection:bg-white selection:text-black">
+      <body className="relative bg-[#050505] text-white min-h-screen flex flex-col font-sans custom-cursor-enabled selection:bg-white selection:text-black">
+        <div
+          aria-hidden="true"
+          className="bg-noise pointer-events-none fixed inset-0 z-[60]"
+        />
         <CustomCursor />
         <Header />
         <main className="flex-grow">{children}</main>

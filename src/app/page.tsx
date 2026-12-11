@@ -7,7 +7,7 @@ import Connect from "@/sections/Connect";
 
 export default function Home() {
   return (
-    <div className="flex flex-col w-full bg-black">
+    <div className="relative flex flex-col w-full bg-black [&>section]:scroll-mt-20">
       <Hero />
       <Projects />
       <Certifications />
